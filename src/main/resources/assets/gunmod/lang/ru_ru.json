@@ -1,0 +1,7 @@
+{
+  "item.gunmod.pistol": "Пистолет",
+  "item.gunmod.rifle": "Автомат",
+  "item.gunmod.shotgun": "Дробовик",
+  "item.gunmod.bullet": "Патрон",
+  "message.gunmod.no_ammo": "Нет патронов!"
+}

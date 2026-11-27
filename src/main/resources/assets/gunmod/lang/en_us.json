@@ -1,0 +1,7 @@
+{
+  "item.gunmod.pistol": "Pistol",
+  "item.gunmod.rifle": "Assault Rifle",
+  "item.gunmod.shotgun": "Shotgun",
+  "item.gunmod.bullet": "Bullet",
+  "message.gunmod.no_ammo": "Out of ammo!"
+}

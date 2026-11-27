@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "gunmod",
+  "version": "${version}",
+  "name": "Gun Mod",
+  "description": "Пистолет, автомат и дробовик с патронами.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.gunmod.GunMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
